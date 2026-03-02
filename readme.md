@@ -1,4 +1,4 @@
-## About
+## About Project
 
 This repository contains JavaScript implementations of famous computer science algorithms.
 
